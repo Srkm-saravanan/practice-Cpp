@@ -1,0 +1,5 @@
+============================================
+Application Log Started: 03-12-2026 22:56:35
+============================================
+[03-12-2026 22:56:35] - [INFO] - Work Area initialized.
+[03-12-2026 22:56:35] - [INFO] - Active session started: saravanan [Role: Employee]

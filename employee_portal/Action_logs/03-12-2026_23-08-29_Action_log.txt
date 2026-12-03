@@ -1,0 +1,6 @@
+============================================
+Application Log Started: 03-12-2026 23:08:29
+============================================
+[03-12-2026 23:08:29] - [INFO] - Work Area initialized.
+[03-12-2026 23:08:29] - [INFO] - Active session started: saravanan [Role: Employee]
+[03-12-2026 23:08:35] - [WARNING] - Add Record validation failed: missing Name, ID, or Department.
